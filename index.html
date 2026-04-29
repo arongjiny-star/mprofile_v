@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">YN.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">안녕하세요, 저는</p>
+      <h1 class="hero-name">홍길동<span class="accent">.</span></h1>
+      <p class="hero-role">
+        <span class="typing-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc">
+        고객의 문제를 기술로 해결하는 사업가입니다.<br />
+        아이디어를 현실로 만드는 것을 즐깁니다.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-outline">연락하기</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="blob"></div>
+      <div class="avatar-ring">
+        <div class="avatar-placeholder">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="35" r="22" fill="#7c6ee0"/>
+            <ellipse cx="50" cy="90" rx="35" ry="28" fill="#7c6ee0"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>스크롤</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            저는 <strong>10년 이상의 사업 경험</strong>을 가진 기업가입니다.
+            스타트업 창업부터 B2B 컨설팅까지 다양한 분야에서 성과를 만들어왔습니다.
+          </p>
+          <p>
+            고객의 성장을 최우선으로 생각하며, 데이터 기반의 전략과
+            실행력으로 비즈니스 목표를 달성합니다.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-num" data-target="47">0</span>
+              <span class="stat-label">완료 프로젝트</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="32">0</span>
+              <span class="stat-label">만족한 고객사</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="10">0</span>
+              <span class="stat-label">년 경력</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-wrap">
+          <h3>핵심 역량</h3>
+          <div class="skill-bars">
+            <div class="skill-bar" data-label="비즈니스 전략" data-pct="92"></div>
+            <div class="skill-bar" data-label="제품 개발" data-pct="85"></div>
+            <div class="skill-bar" data-label="마케팅 & 브랜딩" data-pct="78"></div>
+            <div class="skill-bar" data-label="투자 유치" data-pct="70"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">제공 <span class="accent">서비스</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🚀</div>
+          <h3>스타트업 컨설팅</h3>
+          <p>아이디어 검증부터 MVP 출시, 시장 진입 전략까지 단계별로 함께합니다.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3>비즈니스 전략</h3>
+          <p>데이터를 기반으로 시장을 분석하고 지속 가능한 성장 전략을 수립합니다.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💡</div>
+          <h3>제품 기획</h3>
+          <p>고객 중심의 제품 로드맵을 설계하고 팀과 함께 실행합니다.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🤝</div>
+          <h3>투자 & 파트너십</h3>
+          <p>투자자 네트워크와 연결하고 전략적 파트너십 체결을 지원합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="section-title">주요 <span class="accent">프로젝트</span></h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="startup">스타트업</button>
+        <button class="filter-btn" data-filter="consulting">컨설팅</button>
+        <button class="filter-btn" data-filter="product">제품</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card" data-category="startup">
+          <div class="card-img" style="background:#6c63ff22">
+            <span class="card-emoji">🛒</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">스타트업</span>
+            <h3>이커머스 플랫폼 런칭</h3>
+            <p>소상공인 대상 B2B 이커머스 플랫폼 기획 및 런칭. 6개월 내 GMV 10억 달성.</p>
+          </div>
+        </div>
+        <div class="portfolio-card" data-category="consulting">
+          <div class="card-img" style="background:#ff636322">
+            <span class="card-emoji">📈</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">컨설팅</span>
+            <h3>제조업 디지털 전환</h3>
+            <p>전통 제조업체 디지털 전환 컨설팅. 운영 비용 30% 절감 및 생산성 40% 향상.</p>
+          </div>
+        </div>
+        <div class="portfolio-card" data-category="product">
+          <div class="card-img" style="background:#63ff9722">
+            <span class="card-emoji">📱</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">제품</span>
+            <h3>SaaS 구독 서비스</h3>
+            <p>HR 자동화 SaaS 제품 기획 및 출시. 출시 1년 내 구독자 500사 확보.</p>
+          </div>
+        </div>
+        <div class="portfolio-card" data-category="startup">
+          <div class="card-img" style="background:#ffdd6322">
+            <span class="card-emoji">🌐</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">스타트업</span>
+            <h3>글로벌 마켓플레이스</h3>
+            <p>동남아 진출을 위한 크로스보더 마켓플레이스 구축 및 Series A 투자 유치.</p>
+          </div>
+        </div>
+        <div class="portfolio-card" data-category="consulting">
+          <div class="card-img" style="background:#63d4ff22">
+            <span class="card-emoji">🔍</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">컨설팅</span>
+            <h3>브랜드 리포지셔닝</h3>
+            <p>20년 역사 브랜드의 MZ세대 타겟 리포지셔닝 전략 수립 및 캠페인 실행.</p>
+          </div>
+        </div>
+        <div class="portfolio-card" data-category="product">
+          <div class="card-img" style="background:#c063ff22">
+            <span class="card-emoji">🤖</span>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">제품</span>
+            <h3>AI 분석 대시보드</h3>
+            <p>소매업 고객을 위한 AI 기반 매출 예측 대시보드 기획 및 MVP 개발 총괄.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">연락 <span class="accent">하기</span></h2>
+      <p class="contact-sub">새로운 프로젝트나 협업 제안이 있으신가요? 언제든지 연락주세요.</p>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📧</span>
+            <div>
+              <strong>이메일</strong>
+              <p>hello@yourname.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong>전화</strong>
+              <p>010-1234-5678</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>위치</strong>
+              <p>서울특별시 강남구</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" placeholder="이름" required />
+            <input type="email" placeholder="이메일" required />
+          </div>
+          <input type="text" placeholder="제목" required />
+          <textarea placeholder="메시지를 입력해주세요..." rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">메시지 보내기</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="footer-logo">YN.</p>
+      <p class="footer-copy">© 2026 Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
